@@ -1,61 +1,38 @@
 **English** | [한국어](01-agent-environment-check.ko.md)
 
-[Home](../README.md) · [First session on Windows](../docs/WINDOWS_FIRST_RUN.md) · [Operating principles](../docs/PRINCIPLES.md)
+# Chapter 1 · What have AI agents done on my computer?
 
-# Chapter 1 · Review AI agents and their history on your computer
+## 1. Why do this?
 
-On Windows, Mac and Linux, ask the same three questions: **What is installed? What may it access today? Where did it actually work, and what did it do?** Read the section for your operating system, then make one row per agent.
+If you asked an AI to organize your photos, you might wonder whether it opened the photo folder or worked somewhere else too. This check looks at the computer you already use to find which agents are installed, what they have permission to do, and what their past activity shows.
 
-Include every publisher in discovery. Only an official agent distributed directly by OpenAI, Anthropic or Google is eligible to help conduct the review. Leave unverified apps unopened and use only evidence already visible.
+## 2. Who put this together?
 
-### Windows
+I’m SoonSoon (soonsoon2), the author and contributor to this first edition. I compared AI tools’ settings with their activity records on my Mac. I wrote this guide so my childhood friend Ban, who helped me get started with computers, could try it on his own.
 
-Start in **Settings → Apps → Installed apps**. The [Windows walkthrough](../docs/WINDOWS_FIRST_RUN.md) covers editor extensions, terminal tools and earlier activity on screen. Label work performed in WSL separately.
+<a id="windows"></a>
+<a id="macos"></a>
+<a id="linux"></a>
+<a id="start"></a>
 
-### macOS
+## 3. How do I use it?
 
-Look in **Finder → Applications** for AI apps you use. Also check installed extensions in your editor. For a tool you used only in a terminal, see the optional lookup below.
-
-In **System Settings → Privacy & Security**, check relevant categories such as Full Disk Access and Accessibility for the app and its host terminal or editor. These are macOS grants. Look separately at the agent's project settings for whether it asks before editing files. [Apple settings guide](https://support.apple.com/guide/mac-help/change-privacy-security-settings-on-mac-mchl211c911f/mac)
-
-### Linux
-
-Start with your application menu and the **Installed** list in your software manager. Coverage varies by distribution and installation method. Check editor extensions and terminal tools separately.
-
-Look in the agent's settings for its workspace and approvals for reads, edits and commands. For a Flatpak app, you can use `flatpak list --app` to find its ID, then `flatpak info --show-permissions APP_ID` to inspect its permissions. Skip this step for other installation methods. Keep your normal user privileges. [Flatpak command reference](https://docs.flatpak.org/en/latest/flatpak-command-reference.html)
-
-**Optional for Mac and Linux terminal users:** For example, `command -v codex` checks whether your current shell can find that name. Substitute a command you have used. This does not run the agent; an empty result leaves other installation methods unverified. Keep personal paths local.
-
-### Read the evidence the same way on all three platforms
-
-Open **previous tasks or session history** in an app you used. Review up to three tasks per agent from the past seven days. Record the date, a workspace alias, and the visible action and outcome (read, edit requested, completed or failed). If your terminal or editor used SSH or a container, label the task as remote or container work. Mark missing records as unknown.
-
-| Question | Evidence | When evidence is missing |
-|---|---|---|
-| What is installed? | Installed app and extension lists, presence of known commands, publisher | Record an unverified source. Leave the candidate unopened |
-| What may it access now? | Workspace and execution environment; settings for reading, editing, commands and external connections | Record unknown. Do not test by writing or uploading |
-| Where did it actually work, and what did it do? | **Earlier** task time, workspace, tool action and outcome. Compare the target with the workspace at the time | Distinguish no record, failure, pending approval and completion. Cloud history alone cannot establish execution on this PC |
-
-**Example worksheet (fictional):**
-
-| Agent and installation evidence | Current access and evidence | Earlier location | Recorded action and result |
-|---|---|---|---|
-| Official app in installed list | Asks before edits in app settings | Yesterday, local photo folder | Listing completed. Edit awaiting approval |
-
-### To ask an official agent for guidance
-
-Use the prompt for navigation. Keep other apps’ conversations and settings on your PC.
+**Start with an official AI app that can read information on your computer.** This first edition assumes you already have a desktop app or a terminal app (CLI) distributed directly by OpenAI, Anthropic or Google. Open a new conversation in that app and paste the whole request below. The same request works as a starting point on Windows, Mac and Linux.
 
 ```text
-My operating system is [choose Windows, macOS or Linux]. Help me review installed agents and their earlier activity.
-First guide me through installed apps, installed extensions in the editor I use and terminal tools.
-For each agent I find, tell me where I can see current permissions and existing task history.
-I will inspect up to three tasks per agent from the past seven days, recording only the date,
-a folder alias, action and result. Build a table from the limited facts I choose to supply.
-Mark unsupported conclusions unknown. Do not launch other agents, read private transcripts
-or files, install anything, change settings or upload data.
+Please do a read-only check of the AI agents on my computer and their past work.
+First check which operating system your tools can see. If you can see only a remote computer or a virtual environment, explain that limit and stop.
+Look for AI apps, editor extensions and terminal tools in the installation lists available to my account. Do not launch anything you find.
+For each agent, check which folders its current settings let it read or change, and whether running commands or connecting to the network needs my approval.
+Look at up to three existing tasks per agent from the last seven days. Check only the date, a nickname for the folder, the action and its outcome. Distinguish requests, completions and failures. Mention any recorded action outside the task folder.
+Do not install, change settings, request more access or upload anything. Do not open or retrieve conversations, raw commands, personal file contents or passwords. Keep full paths out of tool output and your reply. Skip a check if you cannot read just the fields you need.
+Explain each agent in plain language. Tell me what its settings allow and what its records show it actually did. Name the source for each finding and say “unknown” where the evidence runs out.
 ```
 
-**Finish when** you have listed the places checked and skipped and filled in access and history for each agent found. Unknown is a valid entry. The table covers the selected account, period and sample.
+## 4. What will I learn?
 
-[Windows worksheet](../docs/WINDOWS_FIRST_RUN.md) · [Operating principles](../docs/PRINCIPLES.md)
+A fictional result might read **“The photo assistant is set to ask before changing files. Yesterday it listed the contents of your photo folder. There was an edit request too, but I couldn’t verify that it finished.”**
+
+You can compare that account with the work you remember asking for. “Unknown” means the agent could not find enough evidence. Work may have happened even on a day with no visible record.
+
+[Home](../README.md) · [Operating principles](../docs/PRINCIPLES.md)

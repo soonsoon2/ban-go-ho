@@ -2,7 +2,14 @@
 
 # How BGH works
 
-BGH is a knowledge base for healthy AI agent use. Its guides combine a task, a bounded check, evidence you can understand, and a next step you choose. These principles apply to desktop apps and CLIs.
+BGH is a collection of practical guides for healthy AI use. Each guide starts with an official desktop or terminal app (CLI) already installed and able to read information on your computer.
+
+## Four parts to every guide
+
+1. **Why do this?** Start with an everyday question or problem.
+2. **Who put this together?** Name the author and contributors, and credit the experience or sources behind the guide.
+3. **How do I use it?** Give the reader a request to paste or an action to try.
+4. **What will I learn?** Show an example result and explain what the reader can conclude from it.
 
 ## First, choose who may work on your PC
 
@@ -40,4 +47,4 @@ If an external agent runs or explains a check, its provider may receive the outp
 - [ ] I know how to stop the agent and have checked the relevant app controls.
 - [ ] I have chosen the next action and reviewed any change, cost or sharing it needs.
 
-[First session on Windows](WINDOWS_FIRST_RUN.md) · [Guide 01: Agent Environment Check](../guides/01-agent-environment-check.md) · [Home](../README.md)
+[Copy the Chapter 1 prompt](../guides/01-agent-environment-check.md#start) · [Home](../README.md)

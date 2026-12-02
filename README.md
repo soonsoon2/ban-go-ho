@@ -4,7 +4,7 @@
 
 ![Ban Go Ho! Youngwoo, a tabby cat in round glasses, takes notes beside a retro PC.](assets/covers/ban-go-ho-notebook.jpg)
 
-**Start Chapter 1 on your computer** · [Windows](docs/WINDOWS_FIRST_RUN.md) · [Mac](guides/01-agent-environment-check.md#macos) · [Linux](guides/01-agent-environment-check.md#linux)
+**[Copy the Chapter 1 prompt](guides/01-agent-environment-check.md#start)** · Windows · Mac · Linux
 
 Asking an AI agent for help is a bit like inviting someone who knows computers well to sit at your PC. If you asked them to sort a few photos and saw them open your work documents, you would pause and point them back to the photos. Chapter 1 helps you do the same with an agent.
 
@@ -22,10 +22,6 @@ That is where **Ban Go Ho!** begins. The name playfully echoes the Korean pronun
 
 ## Chapter 1 · Which AI agents are on my computer, and what have they done?
 
-Find agents among **installed apps, editor extensions and terminal tools** on the PC you already use. For each one, check its **current access settings** and **earlier activity**: which workspace, what action and what outcome? Mark what you cannot verify from the past seven days as unknown.
+Start with a desktop or terminal app (CLI) distributed directly by OpenAI, Anthropic or Google, already installed and able to read information on your computer. Paste one request. The AI checks for installed agents on your operating system and explains what each agent is allowed to do and what its past work records show.
 
-Include all agents you find. Only official agents distributed directly by **OpenAI, Anthropic or Google** are eligible to help conduct the check.
-
-- Choose your platform: [Windows](docs/WINDOWS_FIRST_RUN.md) · [Mac](guides/01-agent-environment-check.md#macos) · [Linux](guides/01-agent-environment-check.md#linux)
-- [Chapter 1 criteria and a prompt for help](guides/01-agent-environment-check.md)
-- [Operating principles](docs/PRINCIPLES.md) · [MIT license](LICENSE)
+[Read Chapter 1](guides/01-agent-environment-check.md) · [Operating principles](docs/PRINCIPLES.md) · [MIT license](LICENSE)
