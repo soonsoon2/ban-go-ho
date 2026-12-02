@@ -4,7 +4,7 @@
 
 ![Ban Go Ho! 둥근 안경을 쓴 고양이 영우가 연필로 컴퓨터 화면의 점검표를 가리킵니다.](assets/covers/ban-go-ho-checklist.jpg)
 
-**처음 오셨나요? [Windows에서 1탄 시작하기](docs/WINDOWS_FIRST_RUN.ko.md)**
+**내 컴퓨터에서 1탄 시작하기** · [Windows](docs/WINDOWS_FIRST_RUN.ko.md) · [Mac](guides/01-agent-environment-check.ko.md#macos) · [Linux](guides/01-agent-environment-check.ko.md#linux)
 
 AI 에이전트에게 일을 맡기는 건 컴퓨터를 아주 잘 다루는 사람에게 내 PC 앞자리를 내주는 것과 비슷합니다. 사진 몇 장을 정리해 달라고 했는데 그 사람이 회사 문서 폴더까지 열고 있다면, 잠깐 멈추고 어디에서 일해야 하는지 다시 이야기하겠죠. AI에게도 그렇게 해보자는 게 반고호 1탄입니다.
 
@@ -20,12 +20,12 @@ AI 에이전트에게 일을 맡기는 건 컴퓨터를 아주 잘 다루는 사
 
 **Ban Go Ho!**라는 이름에는 친구 반과, 반고흐를 떠올리는 말장난, 그리고 **“Go! 해봐. Ho! 힘내!”**라는 응원을 담았습니다.
 
-## 1탄 · 내 Windows에 어떤 AI가 있고, 어디서 뭘 했을까?
+## 1탄 · 내 컴퓨터에 어떤 AI가 있고, 어디서 뭘 했을까?
 
 이미 쓰는 PC의 **설치된 앱·편집기 확장·터미널 도구**에서 에이전트를 찾습니다. 앱마다 **지금 어디까지 허용돼 있는지** 설정에서 확인하고, **예전에 어느 폴더에서 무엇을 했는지** 기존 작업 기록과 대조합니다. 최근 7일 기록에서 확인할 수 없는 부분은 ‘모름’으로 남깁니다.
 
 발견한 앱은 모두 목록에 넣습니다. 점검을 새로 맡길 후보는 **OpenAI·Anthropic·Google이 직접 배포한 공식 에이전트**로 한정합니다.
 
-- [Windows에서 시작하기](docs/WINDOWS_FIRST_RUN.ko.md) — 내 화면에서 찾는 순서와 앱별 결과표
+- 운영체제별 시작점: [Windows](docs/WINDOWS_FIRST_RUN.ko.md) · [Mac](guides/01-agent-environment-check.ko.md#macos) · [Linux](guides/01-agent-environment-check.ko.md#linux)
 - [1탄 점검 기준과 도움 요청문](guides/01-agent-environment-check.ko.md)
 - [반고호의 작동 원칙](docs/PRINCIPLES.ko.md) · [MIT 라이선스](LICENSE)
