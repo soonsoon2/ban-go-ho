@@ -2,6 +2,8 @@
 
 # Ban Go Ho! · BGH
 
+![Ban Go Ho! Youngwoo, a tabby cat in round glasses, takes notes beside a retro PC.](assets/covers/ban-go-ho-notebook.jpg)
+
 **New here? [Start Chapter 1 on Windows](docs/WINDOWS_FIRST_RUN.md).**
 
 Asking an AI agent for help is a bit like inviting someone who knows computers well to sit at your PC. If you asked them to sort a few photos and saw them open your work documents, you would pause and point them back to the photos. Chapter 1 helps you do the same with an agent.
