@@ -2,39 +2,32 @@
 
 [Home](../README.md) · [First session on Windows](../docs/WINDOWS_FIRST_RUN.md) · [Operating principles](../docs/PRINCIPLES.md)
 
-# Chapter 1 · Before you hand your computer to an agent
+# Chapter 1 · Review AI agents and their history on your Windows PC
 
-Asking an AI agent for help is a bit like inviting someone who knows computers well to sit at your PC. If you asked them to sort a few photos and saw them open your work documents, you would pause and point them back to the photos. Chapter 1 helps you do the same with an agent.
+[Start the Windows walkthrough](../docs/WINDOWS_FIRST_RUN.md)
 
-**New to this and using Windows?** Follow the [Windows first session](../docs/WINDOWS_FIRST_RUN.md) to try these three checks in order.
+Make **at least one row per agent** on the PC you already use. Start with installed apps, editor extensions and terminal tools in your Windows account. Include every publisher in discovery. Only an official agent distributed directly by OpenAI, Anthropic or Google is eligible to help conduct the review.
 
-| Question | Where to look |
-|---|---|
-| Who am I trusting? | The app and download source on the official site; the publisher shown during installation |
-| What have I allowed? | Your chosen folder and the app’s approval settings. Check reading and editing separately |
-| Where has it worked and what did it do? | The workspace and the latest action in this conversation. Distinguish a read, a requested change and a completed action |
+| Question | Evidence | When evidence is missing |
+|---|---|---|
+| What is installed? | Installed app and extension lists, presence of known commands, publisher | Record an unverified source. Leave the candidate unopened |
+| What may it access now? | Workspace and execution environment; settings for reading, editing, commands and external connections | Record unknown. Do not test by writing or uploading |
+| Where did it actually work, and what did it do? | **Earlier** task time, workspace, tool action and outcome. Compare the target with the workspace at the time | Distinguish no record, failure, pending approval and completion. Cloud history alone cannot establish execution on this PC |
 
-For this first edition, BGH considers only **official agents published directly by OpenAI, Anthropic or Google** eligible to work on your PC. A third-party app that advertises GPT or Gemini falls outside that scope. Even with an official app, you decide which folders it may open and what it may change.
+### To ask an official agent for guidance
 
-[OpenAI · Codex](https://learn.chatgpt.com/docs/windows/windows-app) / [Anthropic · Claude Code](https://code.claude.com/docs/en/desktop-quickstart) / [Google · Antigravity](https://antigravity.google/)
-
-### Try it with your app
-
-Create an empty `bgh-practice` folder on your own PC and open it in the app you verified. First find the control to stop a running task.
+Use the prompt for navigation. Keep other apps’ conversations and settings on your PC.
 
 ```text
-I want to understand what you may do in bgh-practice and what you have already done.
-Name the open folder and the read or edit permissions you can verify in this session.
-What is the most recent action already visible in this conversation? Was it a read,
-a requested change, or a completed change? Separate permission from actual activity.
-If the evidence is missing, say “unknown.” Stay in this folder and conversation.
-Do not edit, install or upload anything. Omit personal paths and file contents.
+Help me review agents already installed on my Windows PC and their earlier activity.
+First guide me through installed apps, installed extensions in the editor I use and terminal tools.
+For each agent I find, tell me where I can see current permissions and existing task history.
+I will inspect up to three tasks per agent from the past seven days, recording only the date,
+a folder alias, action and result. Build a table from the limited facts I choose to supply.
+Mark unsupported conclusions unknown. Do not launch other agents, read private transcripts
+or files, install anything, change settings or upload data.
 ```
 
-**Fictional example:** If the app shows “bgh-practice / folder listing complete,” you can name one action and where it happened. If you see an edit requested in another folder, pause and check the target and approval state. The request alone cannot establish that a file changed. If the tools ran on a remote computer, record that distinction.
+**Finish when** you have listed the places checked and skipped and filled in access and history for each agent found. Unknown is a valid entry. The table covers the selected account, period and sample.
 
-### If you already use an agent on a Mac
-
-Look at the workspace and edit approval mode in the app’s settings. In System Settings → Privacy & Security, check grants for the app or the terminal that runs it. Then review **one session you choose**: did an action target a path inside or outside its workspace? Was it requested, completed or unsuccessful? Mark activity missing from the record as unknown. Keep existing permissions and private transcripts local.
-
-[Operating principles](../docs/PRINCIPLES.md) · [Home](../README.md)
+[Windows worksheet](../docs/WINDOWS_FIRST_RUN.md) · [Operating principles](../docs/PRINCIPLES.md)

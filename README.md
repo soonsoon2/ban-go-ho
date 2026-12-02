@@ -18,14 +18,12 @@ I remember going to Ban's house and getting to play those games together. Now I 
 
 That is where **Ban Go Ho!** begins. The name playfully echoes the Korean pronunciation of Van Gogh, with “Go!” for giving something a try and “Ho!” as a cheer of encouragement.
 
-## Chapter 1 · Who gets to work on my computer, and how far may they go?
+## Chapter 1 · Which AI agents are on my Windows PC, and what have they done?
 
-For this first edition, BGH considers only **official agents published directly by OpenAI, Anthropic or Google** eligible to work on your PC. A third-party app that advertises GPT or Gemini falls outside that scope. Even with an official app, you decide which folders it may open and what it may change.
+Find agents among **installed apps, editor extensions and terminal tools** on the PC you already use. For each one, check its **current access settings** and **earlier activity**: which workspace, what action and what outcome? Mark what you cannot verify from the past seven days as unknown.
 
-1. **Who am I trusting?** Match the app you use to the one on its publisher’s official site.
-2. **What have I allowed?** Check the selected folder and whether the app asks before making changes.
-3. **Where has it actually worked?** Compare the open folder with one recent action shown on screen.
+Include all agents you find. Only official agents distributed directly by **OpenAI, Anthropic or Google** are eligible to help conduct the check.
 
-- [First session on Windows](docs/WINDOWS_FIRST_RUN.md) — setup, one prompt to copy, and an example of how to read the answer.
-- [Full Chapter 1 guide](guides/01-agent-environment-check.md) — start on another platform or review permissions and activity records for an agent you already use on a Mac.
+- [Start on Windows](docs/WINDOWS_FIRST_RUN.md) — a screen-by-screen walkthrough and a worksheet for each agent
+- [Chapter 1 criteria and a prompt for help](guides/01-agent-environment-check.md)
 - [Operating principles](docs/PRINCIPLES.md) · [MIT license](LICENSE)
