@@ -2,35 +2,37 @@
 
 [Home](../README.md) · [Operating principles](PRINCIPLES.md) · [Chapter 1](../guides/01-agent-environment-check.md)
 
-# Your first BGH session on Windows
+# First session on Windows · Who gets to work on my PC?
 
-**Today's route: one desktop agent → a practice folder → a read-only setup check.**
+Just as you might ask a knowledgeable friend to look at one folder, give your agent a specific place to work. Check these three things before letting it change a file.
 
-BGH is a knowledge base. There is no BGH Windows installer, and today's exercise does not require the Mac tool, Python, Node.js, WSL or a separate agent CLI. Install another tool only if a later task actually needs it and you choose to proceed.
+### 1. Who am I trusting?
 
-## 1. Open one agent
+For this first edition, BGH considers only **official agents published directly by OpenAI, Anthropic or Google** eligible to work on your PC. A third-party app that advertises GPT or Gemini falls outside that scope. Even with an official app, you decide which folders it may open and what it may change.
 
-If you already use a desktop agent, open it with your own account. Otherwise choose one official setup guide: [OpenAI on Windows](https://learn.chatgpt.com/docs/windows/windows-app) or [Claude on desktop](https://code.claude.com/docs/en/desktop-quickstart). Check feature availability and cost in your account. Choose the workspace where you can **open a local folder**, and keep approval prompts enabled for changes.
+[OpenAI · Codex](https://learn.chatgpt.com/docs/windows/windows-app) / [Anthropic · Claude Code](https://code.claude.com/docs/en/desktop-quickstart) / [Google · Antigravity](https://antigravity.google/)
 
-## 2. Open an empty folder
+Choose one app. Compare its name and download source or store publisher with the official site above. The agent’s own claim to be official is insufficient. If you cannot confirm who published it, stop before opening a folder.
 
-In File Explorer, create an empty folder on your PC called `bgh-practice`. Open it in the agent's folder selector. Keep personal documents and work projects outside the practice folder.
+### 2. What have I allowed?
 
-## 3. Copy this request into the agent
+Create an empty folder called `bgh-practice` in File Explorer. Open it in the app’s local workspace and check the folder name on screen. Today you are authorizing **only a read of this folder**. Look for the setting that asks before changing files. If you cannot see it, record “unknown.” Selecting a folder alone does not lock the rest of your PC.
+
+### 3. Where has it worked, and what did it do?
+
+Copy this request into the app you verified.
 
 ```text
-This is my first Ban Go Ho! exercise. Work read-only in the selected bgh-practice folder.
-1. What evidence shows whether your tools run on my Windows PC, in WSL, in a container or in the cloud?
-2. Check the name of the current working folder. Omit the full path and user name.
-3. If you cannot verify the environment or folder, say "unknown" and explain why.
-Do not install anything, create or edit files, change permissions, inspect other folders or upload files.
-Give me two lines with your findings and evidence, and one next action.
+I want to understand what you may do in bgh-practice and what you have already done.
+Name the open folder and the read or edit permissions you can verify in this session.
+What is the most recent action already visible in this conversation? Was it a read,
+a requested change, or a completed change? Separate permission from actual activity.
+If the evidence is missing, say “unknown.” Stay in this folder and conversation.
+Do not edit, install or upload anything. Omit personal paths and file contents.
 ```
 
-## 4. Read the answer
+Compare the answer with the most recent action on screen. For example, **“Listed folder · completed”** supports saying that the agent read the folder listing. **“Edit awaiting approval”** shows a request to change something. If the activity view is empty, write “I can’t tell from this screen.”
 
-For example, **“The folder is bgh-practice. I could not verify that the tools run on local Windows.”** You have confirmed the folder name; you can now check the environment shown in the app. If the folder name is unexpected, stop and reopen the empty practice folder. Finish when you can explain one finding and one remaining uncertainty.
+**Finish this sentence:** “I asked the official app from ___ to read the ___ folder. The action I could verify was ___.” If you see an unexpected folder or action, pause before granting another approval.
 
-Pause if the agent asks for administrator access or payment and check why it is needed. The service may process the conversation and results. Keep private files and passwords out of the exercise.
-
-[Full Chapter 1 guide](../guides/01-agent-environment-check.md) · [Home](../README.md)
+[Full Chapter 1 guide](../guides/01-agent-environment-check.md) · [Operating principles](PRINCIPLES.md)

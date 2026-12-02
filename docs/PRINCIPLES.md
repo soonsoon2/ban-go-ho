@@ -4,6 +4,10 @@
 
 BGH is a knowledge base for healthy AI agent use. Its guides combine a task, a bounded check, evidence you can understand, and a next step you choose. These principles apply to desktop apps and CLIs.
 
+## First, choose who may work on your PC
+
+For this first edition, BGH considers only **official agents published directly by OpenAI, Anthropic or Google** eligible to work on your PC. A third-party app that advertises GPT or Gemini falls outside that scope. Even with an official app, you decide which folders it may open and what it may change.
+
 ## 1. Check something observable
 
 Start with a concrete question, such as whether a required tool can run. State the check, its expected result, and its limits. An agent's explanation alone is not evidence that a setting or protection works.
