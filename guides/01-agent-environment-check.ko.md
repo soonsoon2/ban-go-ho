@@ -2,7 +2,10 @@
 
 # 1탄 · 내 컴퓨터에서 AI가 어디까지 일했을까?
 
-![순순과 반의 4컷. 반은 자기 컴퓨터에 어떤 AI 앱이 있는지 묻고, 순순과 함께 각 앱의 접근 권한과 실제 활동 기록을 살펴봅니다.](../assets/comics/01-agent-activity.ko.jpg)
+<picture>
+  <source media="(max-width: 640px)" srcset="../assets/comics/01-agent-activity.ko.jpg">
+  <img src="../assets/comics/01-agent-activity-strip.ko.jpg" alt="순순과 반의 4컷. 반은 자기 컴퓨터에 어떤 AI 앱이 있는지 묻고, 순순과 함께 각 앱의 접근 권한과 실제 활동 기록을 살펴봅니다.">
+</picture>
 
 ## 1. 왜 필요한가요?
 

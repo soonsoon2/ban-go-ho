@@ -2,7 +2,10 @@
 
 # Ban Go Ho! · BGH
 
-![반고호 소개 4컷. 순순과 반은 어릴 적 같이 게임을 했어요. 이제 AI로 뭔가 만들어 보고 싶은 반과 함께, 내 컴퓨터에서 AI가 무엇을 할 수 있는지 살펴봅니다.](assets/comics/00-project-intro.ko.jpg)
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/comics/00-project-intro.ko.jpg">
+  <img src="assets/comics/00-project-intro-strip.ko.jpg" alt="반고호 소개 4컷. 순순과 반은 어릴 적 같이 게임을 했어요. 이제 AI로 뭔가 만들어 보고 싶은 반과 함께, 내 컴퓨터에서 AI가 무엇을 할 수 있는지 살펴봅니다.">
+</picture>
 
 **[1탄 · AI 활동 확인](guides/01-agent-environment-check.ko.md)** · **[2탄 · 기준 스냅샷 남기기](guides/02-daily-device-health.ko.md)** · Windows · Mac · Linux
 

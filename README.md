@@ -2,7 +2,10 @@
 
 # Ban Go Ho! · BGH
 
-![Four-panel introduction to Ban Go Ho! Childhood friends SoonSoon and Ban remember playing games together. Today Ban wants to build with AI, and the two start by seeing what it can do on his computer.](assets/comics/00-project-intro.en.jpg)
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/comics/00-project-intro.en.jpg">
+  <img src="assets/comics/00-project-intro-strip.en.jpg" alt="Four-panel introduction to Ban Go Ho! Childhood friends SoonSoon and Ban remember playing games together. Today Ban wants to build with AI, and the two start by seeing what it can do on his computer.">
+</picture>
 
 **[Chapter 1 · Check AI activity](guides/01-agent-environment-check.md)** · **[Chapter 2 · Take a baseline snapshot](guides/02-daily-device-health.md)** · Windows · Mac · Linux
 
