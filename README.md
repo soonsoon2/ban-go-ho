@@ -4,7 +4,7 @@
 
 ![Ban Go Ho! Youngwoo, a tabby cat in round glasses, takes notes beside a retro PC.](assets/covers/ban-go-ho-notebook.jpg)
 
-**[Copy the Chapter 1 prompt](guides/01-agent-environment-check.md#start)** · Windows · Mac · Linux
+**[Chapter 1 · Check AI activity](guides/01-agent-environment-check.md#start)** · **[Chapter 2 · Start a computer health diary](guides/02-daily-device-health.md#start)** · Windows · Mac · Linux
 
 Asking an AI agent for help is a bit like inviting someone who knows computers well to sit at your PC. If you asked them to sort a few photos and saw them open your work documents, you would pause and point them back to the photos. Chapter 1 helps you do the same with an agent.
 
@@ -25,3 +25,11 @@ That is where **Ban Go Ho!** begins. The name playfully echoes the Korean pronun
 Start with a desktop or terminal app (CLI) distributed directly by OpenAI, Anthropic or Google, already installed and able to read information on your computer. Paste one request. The AI checks for installed agents on your operating system and explains what each agent is allowed to do and what its past work records show.
 
 [Read Chapter 1](guides/01-agent-environment-check.md) · [Operating principles](docs/PRINCIPLES.md) · [MIT license](LICENSE)
+
+## Chapter 2 · How much free space has my computer lost this week?
+
+[![Youngwoo marks a day on his calendar and looks at the free-space chart on his monitor.](assets/covers/ban-go-ho-daily-health.jpg)](guides/02-daily-device-health.md)
+
+Write down how much space is free today so you have something to compare with next week. Once you’ve seen your first entry, you can ask your computer to keep a daily diary and sum up each week.
+
+[Read Chapter 2](guides/02-daily-device-health.md) · [Copy the first checkup prompt](guides/02-daily-device-health.md#start)

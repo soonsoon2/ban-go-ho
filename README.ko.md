@@ -4,7 +4,7 @@
 
 ![Ban Go Ho! 둥근 안경을 쓴 고양이 영우가 연필로 컴퓨터 화면의 점검표를 가리킵니다.](assets/covers/ban-go-ho-checklist.jpg)
 
-**[1탄 요청문 복사하기](guides/01-agent-environment-check.ko.md#start)** · Windows · Mac · Linux
+**[1탄 · AI 활동 확인](guides/01-agent-environment-check.ko.md#start)** · **[2탄 · 내 컴퓨터 건강 기록 시작](guides/02-daily-device-health.ko.md#start)** · Windows · Mac · Linux
 
 AI 에이전트에게 일을 맡기는 건 컴퓨터를 아주 잘 다루는 사람에게 내 PC 앞자리를 내주는 것과 비슷합니다. 사진 몇 장을 정리해 달라고 했는데 그 사람이 회사 문서 폴더까지 열고 있다면, 잠깐 멈추고 어디에서 일해야 하는지 다시 이야기하겠죠. AI에게도 그렇게 해보자는 게 반고호 1탄입니다.
 
@@ -25,3 +25,11 @@ AI 에이전트에게 일을 맡기는 건 컴퓨터를 아주 잘 다루는 사
 OpenAI·Anthropic·Google이 직접 배포한 데스크톱 앱이나 터미널 앱(CLI)이 이미 설치돼 있고 내 컴퓨터를 읽을 수 있다면 시작할 수 있습니다. 요청문 하나를 보내면 AI가 운영체제에 맞춰 설치된 에이전트를 찾고, 각 앱에 허용된 일과 이전 기록에서 확인된 일을 쉬운 말로 설명해 줍니다.
 
 [1탄 읽기](guides/01-agent-environment-check.ko.md) · [작동 원칙](docs/PRINCIPLES.ko.md) · [MIT 라이선스](LICENSE)
+
+## 2탄 · 내 컴퓨터의 남은 공간, 지난주보다 얼마나 줄었을까?
+
+[![영우가 달력에 하루를 표시하고 모니터의 저장 공간 그래프를 봅니다.](assets/covers/ban-go-ho-daily-health.jpg)](guides/02-daily-device-health.ko.md)
+
+오늘 남은 저장 공간을 한 줄 적어 두면 다음 주에 얼마나 달라졌는지 알 수 있어요. 첫 기록을 열어 본 뒤, 원하면 컴퓨터가 하루 한 번 기록하고 일주일치를 요약하도록 예약해 보세요.
+
+[2탄 읽기](guides/02-daily-device-health.ko.md) · [첫 점검 요청문 복사하기](guides/02-daily-device-health.ko.md#start)

@@ -36,3 +36,5 @@ A fictional result might read **“The photo assistant is set to ask before chan
 You can compare that account with the work you remember asking for. “Unknown” means the agent could not find enough evidence. Work may have happened even on a day with no visible record.
 
 [Home](../README.md) · [Operating principles](../docs/PRINCIPLES.md)
+
+[Next · Start your computer health diary in Chapter 2](02-daily-device-health.md)
