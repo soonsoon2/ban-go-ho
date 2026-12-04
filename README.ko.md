@@ -2,11 +2,9 @@
 
 # Ban Go Ho! · BGH
 
-![Ban Go Ho! 둥근 안경을 쓴 고양이 반이 연필로 컴퓨터 화면의 점검표를 가리킵니다.](assets/covers/ban-go-ho-checklist.jpg)
+![반고호 소개 4컷. 순순과 반은 어릴 적 같이 게임을 했어요. 이제 AI로 뭔가 만들어 보고 싶은 반과 함께, 내 컴퓨터에서 AI가 무엇을 할 수 있는지 살펴봅니다.](assets/comics/00-project-intro.ko.jpg)
 
-**[1탄 · AI 활동 확인](guides/01-agent-environment-check.ko.md#start)** · **[2탄 · 순순과 반의 스냅샷 만화와 첫 점검](guides/02-daily-device-health.ko.md)** · Windows · Mac · Linux
-
-<a href="guides/02-daily-device-health.ko.md"><img src="assets/comics/02-baseline.ko.jpg" width="560" alt="순순과 반의 4컷. 상태가 좋은 날 기준 스냅샷을 남기고 AI의 도움으로 매일 기록해 달라진 점을 비교해요."></a>
+**[1탄 · AI 활동 확인](guides/01-agent-environment-check.ko.md)** · **[2탄 · 기준 스냅샷 남기기](guides/02-daily-device-health.ko.md)** · Windows · Mac · Linux
 
 AI 에이전트에게 일을 맡기는 건 컴퓨터를 아주 잘 다루는 사람에게 내 PC 앞자리를 내주는 것과 비슷합니다. 사진 몇 장을 정리해 달라고 했는데 그 사람이 회사 문서 폴더까지 열고 있다면, 잠깐 멈추고 어디에서 일해야 하는지 다시 이야기하겠죠. AI에게도 그렇게 해보자는 게 반고호 1탄입니다.
 
@@ -23,6 +21,8 @@ AI 에이전트에게 일을 맡기는 건 컴퓨터를 아주 잘 다루는 사
 **Ban Go Ho!**라는 이름에는 친구 반과, 반고흐를 떠올리는 말장난, 그리고 **“Go! 해봐. Ho! 힘내!”**라는 응원을 담았습니다.
 
 ## 1탄 · 내 컴퓨터에 어떤 AI가 있고, 어디서 뭘 했을까?
+
+[![Ban Go Ho! 둥근 안경을 쓴 고양이 반이 연필로 컴퓨터 화면의 점검표를 가리킵니다.](assets/covers/ban-go-ho-checklist.jpg)](guides/01-agent-environment-check.ko.md)
 
 OpenAI·Anthropic·Google이 직접 배포한 데스크톱 앱이나 터미널 앱(CLI)이 이미 설치돼 있고 내 컴퓨터를 읽을 수 있다면 시작할 수 있습니다. 요청문 하나를 보내면 AI가 운영체제에 맞춰 설치된 에이전트를 찾고, 각 앱에 허용된 일과 이전 기록에서 확인된 일을 쉬운 말로 설명해 줍니다.
 

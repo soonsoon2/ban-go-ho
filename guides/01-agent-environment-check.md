@@ -2,6 +2,8 @@
 
 # Chapter 1 · What have AI agents done on my computer?
 
+![Four-panel comic. Ban asks which AI apps are on his PC. SoonSoon explains how they can check what those apps can access and what their activity records show.](../assets/comics/01-agent-activity.en.jpg)
+
 ## 1. Why do this?
 
 If you asked an AI to organize your photos, you might wonder whether it opened the photo folder or worked somewhere else too. This check looks at the computer you already use to find which agents are installed, what they have permission to do, and what their past activity shows.

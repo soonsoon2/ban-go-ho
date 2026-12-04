@@ -2,7 +2,10 @@
 
 # Chapter 2 · How much free space has my computer lost this week?
 
-![Four-panel comic. Ban asks SoonSoon what changed since yesterday. SoonSoon shows him a baseline snapshot. They ask an AI agent to set up a daily entry, then compare today's reading with the baseline.](../assets/comics/02-baseline.en.jpg)
+<picture>
+  <source media="(max-width: 640px)" srcset="../assets/comics/02-baseline.en.jpg">
+  <img src="../assets/comics/02-baseline-strip.en.jpg" alt="Four-panel comic. Ban asks SoonSoon what changed on his PC. They talk about saving a snapshot on a good day, setting up a daily check with AI, and comparing each reading with the baseline.">
+</picture>
 
 **A snapshot is a record of how your computer was doing on a particular day.** A good day to use as your baseline is one when the computer runs as expected, you’ve checked its update status, and there are no unresolved security warnings. If you’re unsure about today, just make an entry for now. Disk and memory readings alone can’t tell you whether a computer is infected.
 
