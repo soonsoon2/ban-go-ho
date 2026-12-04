@@ -2,11 +2,13 @@
 
 # Chapter 2 · How much free space has my computer lost this week?
 
-![Ban Go Ho! Youngwoo marks a day on his calendar and looks at a week of free space on his monitor.](../assets/covers/ban-go-ho-daily-health.jpg)
+![Four-panel comic. Ban asks SoonSoon what changed since yesterday. SoonSoon shows him a baseline snapshot. They ask an AI agent to set up a daily entry, then compare today's reading with the baseline.](../assets/comics/02-baseline.en.jpg)
+
+**A snapshot is a record of how your computer was doing on a particular day.** A good day to use as your baseline is one when the computer runs as expected, you’ve checked its update status, and there are no unresolved security warnings. If you’re unsure about today, just make an entry for now. Disk and memory readings alone can’t tell you whether a computer is infected.
 
 ## 1. Why do this?
 
-Youngwoo wants to install a game. His computer says it has 80 GB free. Is that usual? If he wrote down 92 GB last Monday, he knows his free space **dropped by 12 GB between readings**. Today, all you need is a first entry to compare with later.
+Ban wants to install a game. His computer says it has 80 GB free. Is that usual? If last Monday’s baseline snapshot shows 92 GB, he knows his free space **dropped by 12 GB between readings**.
 
 ## 2. Who put this together?
 
@@ -29,11 +31,13 @@ Explain how to open the diary on my computer and what each field means. Stop the
 
 **What should I look at?** Open `daily.csv` as a table. Free disk space is room for another game or more photos. Memory is the workspace your open apps are using right now. Its reading can change as soon as you close an app.
 
-Here’s a fictional first row from Youngwoo’s Mac.
+Here’s a fictional first row from Ban’s Mac.
 
 | Day | Operating system | Free space | Memory at the time | Last restart |
 |---|---|---|---|---|
 | Nov 2 | macOS 15.7 | 92 GB | Memory pressure normal | Nov 1 at 6 p.m. |
+
+**When you’ve chosen a baseline day**, tell the same app, “Mark today’s existing row as my baseline. Keep its readings as they are.” If you’ve been keeping a diary for a while, you can name a date in place of “today.”
 
 ### Keep a daily diary if you want to
 
@@ -43,6 +47,7 @@ Once you’ve seen your first row, paste this into **the same conversation**. Yo
 I’d like to keep this diary once a day at 9 a.m. local time.
 First show me the schedule name, where the diary will live, what will run, and how to turn it off. Wait until I ask you to register it, then use my account’s built-in scheduler.
 Make the task work with the AI app closed, using local built-in tools without admin access, network access or AI calls. Write the same fields as today to daily.csv, at most one row per local date. If a run is missed, record only the current day once when the computer is next available.
+Compare today's free space with the most recent row I marked as my baseline. Write the signed difference in GB in today's row. Leave the difference blank if the baseline or either reading is missing. Never choose a baseline for me or copy an expired one forward.
 Group days into seven-day periods starting on the date of my first entry. On the next run after each period ends, write a short summary in the weekly folder. Give the number of recorded days, the dates of the first and last valid free-space readings, and their difference. With fewer than two valid readings, say there is too little data to compare.
 On each run keep daily rows for 30 days and weekly summaries for 90 days. Apply cleanup only to the records this diary created.
 After registration do a test run. Verify there is just one row for today and that the schedule is enabled. Tell me what you could not verify.
@@ -56,11 +61,13 @@ If your computer can’t use a scheduler, you can repeat the first prompt on any
 
 ## 4. What will I learn?
 
-> **Youngwoo’s first week · fictional example**
+> **Ban’s first week · fictional example**
 >
-> Recorded on 5 of 7 days. From Monday to Friday, free space went from 92 GB to 80 GB, **a drop of 12 GB between readings**. There were no readings on the weekend.
+> Recorded on 5 of 7 days. Monday’s baseline showed 92 GB free. Friday’s entry showed 80 GB, so the difference for Friday was **−12 GB**. There were no readings on the weekend.
 
 After a week, open the summary in the `weekly` folder inside `BGH-Health`. The dates can help you ask a more specific question, such as “Did I install a game that day?” Finding the cause takes a separate check.
+
+The baseline row follows the same 30-day retention rule. If the difference later goes blank, choose a recent entry from a day you’ve checked and mark it as your new baseline.
 
 An AI app may send conversations and tool output to its provider. The requests above direct readings into a local file and ask for scheduled runs that work without AI calls.
 

@@ -2,9 +2,11 @@
 
 # Ban Go Ho! · BGH
 
-![Ban Go Ho! Youngwoo, a tabby cat in round glasses, takes notes beside a retro PC.](assets/covers/ban-go-ho-notebook.jpg)
+![Ban Go Ho! Ban, a tabby cat in round glasses, takes notes beside a retro PC.](assets/covers/ban-go-ho-notebook.jpg)
 
-**[Chapter 1 · Check AI activity](guides/01-agent-environment-check.md#start)** · **[Chapter 2 · Start a computer health diary](guides/02-daily-device-health.md#start)** · Windows · Mac · Linux
+**[Chapter 1 · Check AI activity](guides/01-agent-environment-check.md#start)** · **[Chapter 2 · A baseline snapshot with SoonSoon and Ban](guides/02-daily-device-health.md)** · Windows · Mac · Linux
+
+<a href="guides/02-daily-device-health.md"><img src="assets/comics/02-baseline.en.jpg" width="560" alt="Four panels with SoonSoon and Ban. Take a baseline on a good day, then use an AI agent to set up a daily record and compare what changes."></a>
 
 Asking an AI agent for help is a bit like inviting someone who knows computers well to sit at your PC. If you asked them to sort a few photos and saw them open your work documents, you would pause and point them back to the photos. Chapter 1 helps you do the same with an agent.
 
@@ -28,7 +30,7 @@ Start with a desktop or terminal app (CLI) distributed directly by OpenAI, Anthr
 
 ## Chapter 2 · How much free space has my computer lost this week?
 
-[![Youngwoo marks a day on his calendar and looks at the free-space chart on his monitor.](assets/covers/ban-go-ho-daily-health.jpg)](guides/02-daily-device-health.md)
+[![Ban marks a day on his calendar and looks at the free-space chart on his monitor.](assets/covers/ban-go-ho-daily-health.jpg)](guides/02-daily-device-health.md)
 
 Write down how much space is free today so you have something to compare with next week. Once you’ve seen your first entry, you can ask your computer to keep a daily diary and sum up each week.
 
